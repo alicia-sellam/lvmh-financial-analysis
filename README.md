@@ -21,6 +21,27 @@ C'est la question de départ de ce projet. J'ai analysé les comptes consolidés
 - **Pont de cash-flow 2024 → 2025** : j'ai décomposé la hausse de 855 M€ poste par poste.
 - **Diagnostic** sous forme de SWOT financier, puis des pistes de pilotage.
 
+
+## Méthodologie
+
+Pour réaliser cette analyse, j'ai suivi plusieurs étapes :
+
+1. Collecte des données à partir des états financiers consolidés publiés par LVMH.
+2. Organisation des données financières sur trois exercices (2023–2025).
+3. Calcul des principaux indicateurs de rentabilité et d'endettement.
+4. Analyse des variations du besoin en fonds de roulement et des investissements.
+5. Décomposition de l'évolution du cash-flow disponible entre 2024 et 2025.
+
+## Outils utilisés
+
+- Microsoft Excel : organisation des données, calcul des indicateurs et modélisation financière.
+- Analyse financière : étude de la rentabilité, de la trésorerie et de la structure financière.
+
+## Limites de l'analyse
+
+Cette étude repose sur les informations financières publiées par le groupe. Elle constitue une analyse rétrospective et ne permet pas, à elle seule, de prévoir les performances futures de LVMH.
+
+Projet personnel à visée académique, sans affiliation avec LVMH.
 ## Ce que montre l'analyse
 
 Le cash généré par l'activité recule bien (-2,3 Md€), mais trois éléments compensent largement :
